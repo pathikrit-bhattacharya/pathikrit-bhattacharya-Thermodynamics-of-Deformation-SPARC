@@ -1,6 +1,6 @@
 # Thermodynamics of Deformable Solids and Damage
 
-A graduate course on the thermodynamics of deformable solids — from classical thermodynamic potentials, through continuum mechanics and the Clausius-Duhem inequality, to continuum damage mechanics and its application to dynamic rock fracture and earthquake rupture.
+A graduate course on the thermodynamics of deformable solids and damage — from classical thermodynamic potentials, through continuum mechanics and the Clausius-Duhem inequality, to continuum damage mechanics and its application to dynamic rock fracture and earthquake rupture.
 
 Based on lecture notes by **Harsha S. Bhat** (École Normale Supérieure, Paris) and **Pathikrit Bhattacharya** (National Institute of Science Education and Research, Bhubaneswar).
 
