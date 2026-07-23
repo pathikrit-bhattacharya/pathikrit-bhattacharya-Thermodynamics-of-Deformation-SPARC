@@ -1,4 +1,4 @@
-# Thermodynamics of Deformable Solids
+# Thermodynamics of Deformable Solids and Damage
 
 A graduate course on the thermodynamics of deformable solids — from classical thermodynamic potentials, through continuum mechanics and the Clausius-Duhem inequality, to continuum damage mechanics and its application to dynamic rock fracture and earthquake rupture.
 
